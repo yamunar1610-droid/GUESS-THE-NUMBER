@@ -1,0 +1,20 @@
+def collatz(number):
+    while number != 1:
+        print(number, end=' -> ')
+        if number % 2 == 0:
+            # If even, divide by 2
+            number = number // 2
+        else:
+            # If odd, multiply by 3 and add 1
+            number = 3 * number + 1
+    print(1)
+
+# Example usage
+try:
+    user_input = int(input("Enter a positive integer: "))
+    if user_input > 0:
+        collatz(user_input)
+    else:
+        print("Please enter a number greater than 0.")
+except ValueError:
+    print("Invalid input. Please enter a whole number.")
